@@ -25,8 +25,6 @@
 |![](https://avatars.githubusercontent.com/u/212347248?v=4)|![](https://avatars.githubusercontent.com/u/123955813?v=4)|![](https://avatars.githubusercontent.com/u/74086324?v=4)|![](https://avatars.githubusercontent.com/u/80542421?v=4)|![](https://avatars.githubusercontent.com/u/55056889?v=4)
 |준비됐엉️ |hello world |일단 해보기 |다 경험이고 추억이다|hello world
 
-<img width="900" height="356" alt="mainbanner" src="https://github.com/user-attachments/assets/1266dc83-6210-420a-84cd-5ee0e81db3b4" />
-
 ### 프로젝트 목표
 
 - 팀 OwlCloud도 사용하고싶은 서비스 만들기
