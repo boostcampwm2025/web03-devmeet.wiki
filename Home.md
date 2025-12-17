@@ -16,7 +16,7 @@
 
 ## 🦉 Team OwlCloud 소개
 
-<img width="1600" height="300" alt="image" src="https://github.com/user-attachments/assets/8a2a6ac9-b3a8-4bc1-a034-f20247321440" />
+<img width="1600" alt="image" src="https://github.com/user-attachments/assets/8a2a6ac9-b3a8-4bc1-a034-f20247321440" />
 
 |Logan(로건)|Tony(토니)|Andrew(앤드류)|Lisey(리시)|Kuma(쿠마)|
 |:---:|:---:|:---:|:---:|:---:|
