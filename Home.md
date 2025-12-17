@@ -23,7 +23,32 @@
 |ISTP|INFP|ISTP|ISTJ|ESTJ|
 |[@KimDwDev](https://github.com/KimDwDev)|[@seorang42](https://github.com/seorang42)|[@tjsdn052](https://github.com/tjsdn052)|[@chamny20](https://github.com/chamny20)|[@ChaJiTae](https://github.com/ChaJiTae)
 |![](https://avatars.githubusercontent.com/u/212347248?v=4)|![](https://avatars.githubusercontent.com/u/123955813?v=4)|![](https://avatars.githubusercontent.com/u/74086324?v=4)|![](https://avatars.githubusercontent.com/u/80542421?v=4)|![](https://avatars.githubusercontent.com/u/55056889?v=4)
-|I am ready|hello world|hello world|다 경험이고 다 추억이다|hello world|
+|준비 됬엉️ 프로젝트 소개
+
+<img width="900" height="356" alt="mainbanner" src="https://github.com/user-attachments/assets/1266dc83-6210-420a-84cd-5ee0e81db3b4" />
+
+### 프로젝트 목표
+
+- 팀 OwlCloud도 사용하고싶은 서비스 만들기
+- 실제 사용자들이 사용할 수 있는 서비스 만들기
+- 근거있는 코드 짜기
+- 문서화 잘하기
+- 장기적인 유지보수 및 운영이 가능한 서비스 만들기
+- 재밌게 추억쌓기
+
+<br/>
+
+
+## 🦉 Team OwlCloud 소개
+
+<img width="1600" height="300" alt="image" src="https://github.com/user-attachments/assets/8a2a6ac9-b3a8-4bc1-a034-f20247321440" />
+
+|Logan(로건)|Tony(토니)|Andrew(앤드류)|Lisey(리시)|Kuma(쿠마)|
+|:---:|:---:|:---:|:---:|:---:|
+|ISTP|INFP|ISTP|ISTJ|ESTJ|
+|[@KimDwDev](https://github.com/KimDwDev)|[@seorang42](https://github.com/seorang42)|[@tjsdn052](https://github.com/tjsdn052)|[@chamny20](https://github.com/chamny20)|[@ChaJiTae](https://github.com/ChaJiTae)
+|![](https://avatars.githubusercontent.com/u/212347248?v=4)|![](https://avatars.githubusercontent.com/u/123955813?v=4)|![](https://avatars.githubusercontent.com/u/74086324?v=4)|![](https://avatars.githubusercontent.com/u/80542421?v=4)|![](https://avatars.githubusercontent.com/u/55056889?v=4)
+|준비됐엉|hello world|hello world|다 경험이고 다 추억이다|hello world|
 
 <br/>
 
