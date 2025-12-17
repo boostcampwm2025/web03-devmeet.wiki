@@ -38,20 +38,6 @@
 
 <br/>
 
-
-## 🦉 Team OwlCloud 소개
-
-<img width="1600" height="300" alt="image" src="https://github.com/user-attachments/assets/8a2a6ac9-b3a8-4bc1-a034-f20247321440" />
-
-|Logan(로건)|Tony(토니)|Andrew(앤드류)|Lisey(리시)|Kuma(쿠마)|
-|:---:|:---:|:---:|:---:|:---:|
-|ISTP|INFP|ISTP|ISTJ|ESTJ|
-|[@KimDwDev](https://github.com/KimDwDev)|[@seorang42](https://github.com/seorang42)|[@tjsdn052](https://github.com/tjsdn052)|[@chamny20](https://github.com/chamny20)|[@ChaJiTae](https://github.com/ChaJiTae)
-|![](https://avatars.githubusercontent.com/u/212347248?v=4)|![](https://avatars.githubusercontent.com/u/123955813?v=4)|![](https://avatars.githubusercontent.com/u/74086324?v=4)|![](https://avatars.githubusercontent.com/u/80542421?v=4)|![](https://avatars.githubusercontent.com/u/55056889?v=4)
-|준비 됐엉|hello world|hello world|다 경험이고 다 추억이다|hello world|
-
-<br/>
-
 ### 팀 목표
 
 
