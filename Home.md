@@ -25,15 +25,6 @@
 |![](https://avatars.githubusercontent.com/u/212347248?v=4)|![](https://avatars.githubusercontent.com/u/123955813?v=4)|![](https://avatars.githubusercontent.com/u/74086324?v=4)|![](https://avatars.githubusercontent.com/u/80542421?v=4)|![](https://avatars.githubusercontent.com/u/55056889?v=4)
 |준비됐엉️ |hello world |일단 해보기 |다 경험이고 추억이다|hello world
 
-### 프로젝트 목표
-
-- 팀 OwlCloud도 사용하고싶은 서비스 만들기
-- 실제 사용자들이 사용할 수 있는 서비스 만들기
-- 근거있는 코드 짜기
-- 문서화 잘하기
-- 장기적인 유지보수 및 운영이 가능한 서비스 만들기
-- 재밌게 추억쌓기
-
 <br/>
 
 ### 팀 목표
