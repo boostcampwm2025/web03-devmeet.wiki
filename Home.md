@@ -23,7 +23,7 @@
 |ISTP|INFP|ISTP|ISTJ|ESTJ|
 |[@KimDwDev](https://github.com/KimDwDev)|[@seorang42](https://github.com/seorang42)|[@tjsdn052](https://github.com/tjsdn052)|[@chamny20](https://github.com/chamny20)|[@ChaJiTae](https://github.com/ChaJiTae)
 |![](https://avatars.githubusercontent.com/u/212347248?v=4)|![](https://avatars.githubusercontent.com/u/123955813?v=4)|![](https://avatars.githubusercontent.com/u/74086324?v=4)|![](https://avatars.githubusercontent.com/u/80542421?v=4)|![](https://avatars.githubusercontent.com/u/55056889?v=4)
-|준비 해라 ㅎㅎ|hello world|hello world|다 경험이고 다 추억이다|hello world|
+|I am ready|hello world|hello world|다 경험이고 다 추억이다|hello world|
 
 <br/>
 
