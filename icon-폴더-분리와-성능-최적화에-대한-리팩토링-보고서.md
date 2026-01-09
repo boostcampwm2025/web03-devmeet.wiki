@@ -121,4 +121,4 @@ import { ArrowIcon, TextBoxIcon } from '@/assets/icons/whiteboard';
     - SWC : 정적 분석을 효율적으로 꼼꼼히 수행
     - 기본 설정에서 최적의 Tree Shaking 과정을 거침
 
-### 결론 : react에서 발생하는 Tree shaking 관련 문제는 next.js에서 “덜” 걱정해도 된다
+### 결론 : react에서 발생하는 Tree shaking 관련 문제는 next.js에서 **덜** 걱정해도 된다
