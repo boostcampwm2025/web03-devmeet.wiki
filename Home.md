@@ -1,6 +1,6 @@
 ## 🛎️ 프로젝트 소개
 
-<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/b5999af5-9063-40bf-86db-edd7dd6614c1" />
+<img width="854" height="480" alt="image" src="https://github.com/user-attachments/assets/b5999af5-9063-40bf-86db-edd7dd6614c1" />
 
 
 ### 프로젝트 목표
