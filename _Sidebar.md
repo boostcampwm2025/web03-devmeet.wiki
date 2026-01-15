@@ -35,7 +35,7 @@
 <h2> 기술문서 모음 </h2>
 
   <ul>
-    <li><a href="https://github.com/boostcampwm2025/web03-clobby/wiki/React%E2%80%90Konva-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-SVG-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%9D%B4%EC%8A%88-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EC%95%88">icon 폴더 분리와 성능 최적화에 대한 리팩토링 보고서</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web03-clobby/wiki/React%E2%80%90Konva-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-SVG-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%9D%B4%EC%8A%88-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EC%95%88">React-Konva 라이브러리 환경에서의 SVG 렌더링 이슈 및 해결 방안</a></li>
     <li><a href="https://github.com/boostcampwm2025/web03-clobby/wiki/%EC%BD%94%EB%93%9C%EC%97%90%EB%94%94%ED%84%B0-%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%98%91%EC%97%85%EC%97%90-%ED%95%84%EC%9A%94%ED%95%9C-%EA%B8%B0%EC%88%A0-%EC%A0%95%EB%A6%AC">코드에디터 실시간 협업에 필요한 기술 정리</a></li>
   </ul>
 
