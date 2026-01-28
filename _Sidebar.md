@@ -18,7 +18,7 @@
 
   <ul>
     <li><a href="/boostcampwm2025/web03-owl_cloud/wiki/🗺-서비스-용어-정리"> 🗺 서비스 용어 정리</a></li>
-    <li><a href="/boostcampwm2025/web03-owl_cloud/wiki/📋-기획-문서"> 📋 기획 문서</a></li>
+    <li><a href="/https://github.com/boostcampwm2025/web03-devmeet/wiki/%F0%9F%93%8B-%EA%B8%B0%ED%9A%8D-%EB%AC%B8%EC%84%9C"> 📋 기획 문서</a></li>
     <li><a href="#"> 🧩 기능 명세 (TODO)</a></li>
     <li><a href="#"> 🎨 디자인 시스템(TODO)</a></li>
 
