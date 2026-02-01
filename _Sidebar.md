@@ -52,15 +52,3 @@
 
 </ul>
 
-
-
-<h2> 기록 </h2>
-
-<details>
-  <summary>🗓 회의록</summary>
-
-  <ul>
-    <li><a href="#">12/12</a></li>
- 
-  </ul>
-</details>
