@@ -27,7 +27,10 @@
 <h2> 개발 DOCS </h2>
 
   <ul>
-    <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%EC%BD%94%EB%93%9C%EC%97%90%EB%94%94%ED%84%B0-%EC%8B%A4%EC%8B%9C%EA%B0%84-Yjs-%EB%8F%99%EA%B8%B0%ED%99%94-Flow">🧱 코드에디터 실시간 Yjs 동기화 아키텍처</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/WebRTC-(SFU)-%EA%B8%B0%EB%B0%98-%EC%8B%A4%EC%8B%9C%EA%B0%84-%ED%99%94%EC%83%81-%EC%9D%8C%EC%84%B1-%ED%86%B5%ED%99%94-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">🧱 WebRTC (SFU) 기반 실시간 화상 음성 통화 아키텍처</a></li>
+<li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%EC%BD%94%EB%93%9C%EC%97%90%EB%94%94%ED%84%B0-%EC%8B%A4%EC%8B%9C%EA%B0%84-Yjs-%EB%8F%99%EA%B8%B0%ED%99%94-Flow">🧱 코드에디터 실시간 Yjs 동기화 아키텍처</a></li>
+<li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%B1%84%ED%8C%85-%EB%B0%8F-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8C%8C%EC%9D%BC-%EC%A0%84%EC%86%A1-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98">🧱 웹소켓 채팅 및 대용량 파일 전송 시스템 아키텍처
+</a></li>
     <li><a href="#"> 📁 프로젝트 구조</a></li>
   </ul>
 
