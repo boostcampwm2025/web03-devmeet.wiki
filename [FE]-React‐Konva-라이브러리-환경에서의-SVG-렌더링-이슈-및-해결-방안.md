@@ -130,3 +130,5 @@
 - [Konva를 사용하여 캔버스에 SVG 이미지를 그리는 방법](https://konvajs.org/docs/sandbox/SVG_On_Canvas.html)
 - [HTML5 canvas Path](https://konvajs.org/docs/shapes/Path.html)
 - [HTML5 canvas Image](https://konvajs.org/docs/shapes/Image.html)
+
+작성자 : Kuma
