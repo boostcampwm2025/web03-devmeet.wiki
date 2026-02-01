@@ -1,7 +1,7 @@
 <h1>개요</h1>
 <ul>
 <li>React 기반의 웹 애플리케이션에서 SVG 아이콘을 사용할 때, 일반적인 DOM 환경(<code>react-dom</code>)과 Canvas 환경(<code>react-konva</code>)은 렌더링 방식에 근본적인 차이가 존재함</li>
-<li>React-Konva 내에서 일반적인 SVG 컴포넌트 사용이 불가능한 원인 분석 및 실무에서 적용 가능한 해결책과 대안을 제시</li>
+<li>React-Konva 내에서 일반적인 SVG 컴포넌트 사용이 불가능한 원인 분석 적용 가능한 해결책 제시</li>
 </ul>
 <h1>문제 원인 분석: 왜 <code>&lt;svg&gt;</code> 태그가 안 되는가?</h1>
 <h2>1. 렌더링 컨텍스트의 차이 (DOM vs Canvas)</h2>
