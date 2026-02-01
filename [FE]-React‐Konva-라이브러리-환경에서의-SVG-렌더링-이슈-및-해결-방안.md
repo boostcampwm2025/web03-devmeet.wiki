@@ -126,4 +126,7 @@
 구현 난이도 | 중 (데이터 추출 필요) | 하 (파일 로드) | 상 (좌표 동기화 필요)
 성능 | 우수 | 우수 | 좋지 않음 (다량 사용 시)
 
-<!-- notionvc: 7539a0fa-af65-4513-bda8-0bbe9f8024b1 -->
+# 참고 자료
+- [Konva를 사용하여 캔버스에 SVG 이미지를 그리는 방법](https://konvajs.org/docs/sandbox/SVG_On_Canvas.html)
+- [HTML5 canvas Path](https://konvajs.org/docs/shapes/Path.html)
+- [HTML5 canvas Image](https://konvajs.org/docs/shapes/Image.html)
