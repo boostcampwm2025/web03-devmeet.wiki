@@ -57,6 +57,6 @@
 <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BBE%5D-%ED%9A%8C%EC%9D%98-%EB%8B%A8%EC%9C%84-%ED%98%91%EC%97%85-%ED%88%B4-%EC%83%81%ED%83%9C-%EA%B3%B5%EC%9C%A0-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95"> [BE] 회의 단위 협업 툴 상태 공유 문제 해결 과정 </a></li>
 
 <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BBE%5D-Yjs-%EA%B8%B0%EB%B0%98-%EB%AC%B8%EC%84%9C-%EB%8F%99%EA%B8%B0%ED%99%94-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95"> [BE] Yjs 기반 문서 동기화 문제 해결 과정 </a></li>
-<li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BCode-Review%5D-n8n%EC%9C%BC%EB%A1%9C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0-%EA%B0%9C%EC%84%A0-%EB%B0%8F-%EB%B3%B4%EC%99%84%ED%95%98%EA%B8%B0"> [n8n] 코드리뷰 자동화하기</a></li>
+<li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BCode-Review%5D-n8n%EC%9C%BC%EB%A1%9C-%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0-%EA%B0%9C%EC%84%A0-%EB%B0%8F-%EB%B3%B4%EC%99%84%ED%95%98%EA%B8%B0"> [n8n] n8n으로 코드리뷰 개선 및 보완하기</a></li>
 </ul>
 
