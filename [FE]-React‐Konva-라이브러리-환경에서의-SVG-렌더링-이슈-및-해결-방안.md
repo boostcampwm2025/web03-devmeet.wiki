@@ -31,8 +31,11 @@
 </ul>
 <h3>결론</h3>
 <ul>
-<li>&lt;YoutubeIcon/&gt;과 같은 &lt;svg&gt; 태그를 반환한다면, React-Konva는 이를 캔버스 위에 그릴 방법을 알지 못해 무시하거나 에러를 발생시킴.</li>
+<li>&lt;svg&gt; 태그를 반환한다면, React-Konva는 이를 캔버스 위에 그릴 방법을 알지 못해 무시하거나 에러를 발생시킴.</li>
 </ul>
+
+<br><br>
+
 <h1>주요 해결 방안 및 기술 분석</h1>
 <h2>1. <code>&lt;Path&gt;</code> 컴포넌트 사용 (Vector 방식)</h2>
 <ul>
