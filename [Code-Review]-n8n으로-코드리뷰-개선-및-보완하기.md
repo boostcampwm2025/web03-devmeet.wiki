@@ -53,7 +53,7 @@
 
 - 기입 예시
     
-    <img width="1171" height="684" alt="스크린샷_2026-01-25_오후_2 45 05" src="https://github.com/user-attachments/assets/1c8615ee-3a32-4ccd-89c7-de1a01079944" />
+    <img width="800" height="500" alt="스크린샷_2026-01-25_오후_2 45 05" src="https://github.com/user-attachments/assets/1c8615ee-3a32-4ccd-89c7-de1a01079944" />
     
 ### 3단계: 워크플로우 만들기 (노드 배치)
 
@@ -67,23 +67,23 @@
 
 3-1. 하단 화면에서 `Start from scratch`클릭
 
-<img width="1917" height="927" alt="스크린샷_2026-01-25_오후_2 46 23" src="https://github.com/user-attachments/assets/9274c0e2-d459-4b86-ac37-6ad15a3f364b" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_2 46 23" src="https://github.com/user-attachments/assets/9274c0e2-d459-4b86-ac37-6ad15a3f364b" />
 
 3-2. 다음 화면에서 중앙에 `Add first step…` 클릭
 
-<img width="1916" height="926" alt="스크린샷_2026-01-25_오후_2 47 16" src="https://github.com/user-attachments/assets/a1c6e59d-e99b-4291-b783-2b33b8d6f094" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_2 47 16" src="https://github.com/user-attachments/assets/a1c6e59d-e99b-4291-b783-2b33b8d6f094" />
 
 3-3. 검색창에서 Github 검색 후 `Github` 클릭
 
-<img width="1919" height="924" alt="스크린샷_2026-01-25_오후_2 52 25" src="https://github.com/user-attachments/assets/74a46512-1736-4d06-bcb0-a8c1e37af68d" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_2 52 25" src="https://github.com/user-attachments/assets/74a46512-1736-4d06-bcb0-a8c1e37af68d" />
 
 3-4. `on pull request` 검색
 
-<img width="1916" height="923" alt="스크린샷_2026-01-25_오후_2 53 40" src="https://github.com/user-attachments/assets/8a8336fd-e0ae-4932-9802-147fd91ed6fd" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_2 53 40" src="https://github.com/user-attachments/assets/8a8336fd-e0ae-4932-9802-147fd91ed6fd" />
 
 3-5. 설정창에서 레포 설정 기입
 
-<img width="1200" height="720" alt="스크린샷_2026-01-25_오후_2 54 26" src="https://github.com/user-attachments/assets/250d8d9a-d7cc-4325-b862-950a6ca07b75" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_2 54 26" src="https://github.com/user-attachments/assets/250d8d9a-d7cc-4325-b862-950a6ca07b75" />
 
 - 레포 설정 예시)
     - Credential to connect with → 아까 2번에서 만들었던 내용 클릭
@@ -97,7 +97,7 @@
         - `Pull Request`로 설정
     - 전부 기입 후 예시
         
-        <img width="1915" height="923" alt="스크린샷_2026-01-25_오후_2 56 41" src="https://github.com/user-attachments/assets/06ec9b10-1e7a-45ee-b3cd-a1a91870979b" />
+        <img width="800" height="400" alt="스크린샷_2026-01-25_오후_2 56 41" src="https://github.com/user-attachments/assets/06ec9b10-1e7a-45ee-b3cd-a1a91870979b" />
 
         
     - 주의 사항
@@ -116,7 +116,7 @@
 
 3-6. `Execute step` 버튼 클릭하기 → 클릭 이후에 **`Listening for events...`** (신호 기다리는 중) 상태로 바뀜
 
-<img width="1915" height="919" alt="스크린샷_2026-01-25_오후_3 02 54" src="https://github.com/user-attachments/assets/66ab0b60-5398-4c80-a68b-fc27b0ba8671" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_3 02 54" src="https://github.com/user-attachments/assets/66ab0b60-5398-4c80-a68b-fc27b0ba8671" />
 
 > **2. HTTP Request 노드 (변경된 코드 가져오기)**
 > 
@@ -125,31 +125,32 @@
 
 2-1. n8n 캔버스(바탕화면)에서 **`+` 버튼**을 누르고 **`HTTP Request`** 노드를 추가해서 연결해 주세요.
 
-<img width="1200" height="641" alt="스크린샷_2026-01-25_오후_9 22 15" src="https://github.com/user-attachments/assets/f5a6f972-ff61-4555-9b2b-23ce7059f7cc" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_9 22 15" src="https://github.com/user-attachments/assets/f5a6f972-ff61-4555-9b2b-23ce7059f7cc" />
 
 
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_9 24 01" src="https://github.com/user-attachments/assets/16b86445-1228-4637-b2fe-058070c77f4d" />
 
-![스크린샷 2026-01-25 오후 9.24.01.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.24.01.png)
 
 2-2. URL 설정 (주소 연결)
 
 - **Method:** `GET` (기본값)
 - **URL:** 입력창 옆의 작은 데이터 아이콘(표 모양)이나 **변수 아이콘**을 클릭하세요.
     
-    ![스크린샷 2026-01-25 오후 9.27.19.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.27.19.png)
+    <img width="1418" height="659" alt="스크린샷_2026-01-25_오후_9 27 19" src="https://github.com/user-attachments/assets/ff53ea2c-23b4-4e90-bf93-f4fb0e41adfe" />
+
     
     - 왼쪽 트리(Input Data)에서 `pull_request` -> `diff_url`을 찾아서 마우스로 끌어다 URL 칸에 넣으세요.
     - 결과적으로 `{{ $json.pull_request.diff_url }}` 같은 모양이 됩니다.
     
-    ![스크린샷 2026-01-25 오후 9.27.54.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.27.54.png)
-    
+    <img width="1868" height="873" alt="스크린샷_2026-01-25_오후_9 27 54" src="https://github.com/user-attachments/assets/148d5648-8d66-45e5-b4d8-69c420c94577" />
 
 2-3. 인증 설정 (중요: 비공개 레포지토리 접근)
 
 - 부스트캠프 레포지토리는 보통 비공개(Private)이므로, 그냥 접속하면 권한 없음 에러가 뜹니다.
 - **아까 만든 토큰을 여기서도 써야 합니다.**
     
-    ![스크린샷 2026-01-25 오후 9.30.56.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.30.56.png)
+    <img width="591" height="831" alt="스크린샷_2026-01-25_오후_9 30 56" src="https://github.com/user-attachments/assets/b6fafb10-2113-42c4-ae8a-70b44e321f16" />
+
     
     - **Authentication:** `Generic Credential Type` 선택
     - **Generic Auth Type:** `Header Auth` 선택
@@ -160,11 +161,12 @@
             - (주의: `token` 한 칸 띄우고 아까 복사해둔 `ghp_` 토큰 전체를 붙여넣으세요.)
         - **Allowed HTTP Request Domains : All(그대로 두기)**
     
-    ![스크린샷 2026-01-25 오후 9.33.34.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.33.34.png)
-    
+     <img width="1183" height="725" alt="스크린샷_2026-01-25_오후_9 33 34" src="https://github.com/user-attachments/assets/987945f9-ce58-4a5c-bae7-fba7c8a8e6eb" />
+
+       
 - 최종 설정
     
-    ![스크린샷 2026-01-25 오후 9.36.47.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.36.47.png)
+    <img width="594" height="721" alt="스크린샷_2026-01-25_오후_9 36 47" src="https://github.com/user-attachments/assets/950d6029-f617-4a52-8fca-39cda0f3af4c" />
     
 
 2-4. 실행 및 확인
@@ -172,7 +174,7 @@
 - 설정을 마쳤으면 **`Execute step`** 버튼을 눌러보세요.
 - **성공하면?** OUTPUT 창에 `diff --git a/README.md ...` 처럼 **`+`,  기호가 섞인 복잡한 코드 덩어리**가 텍스트로 보일 겁니다.
 
-![스크린샷 2026-01-25 오후 9.23.05.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.23.05.png)
+<img width="1866" height="868" alt="스크린샷_2026-01-25_오후_9 23 05" src="https://github.com/user-attachments/assets/3285cc52-9178-4a5c-8b8f-5d062736f8c6" />
 
 > **3. OpenAI Chat Model 노드 (AI 뇌)**
 > 
@@ -192,8 +194,7 @@
     - **"Create API key"** 버튼을 누릅니다.
     - 생성된 **API Key**를 복사해서 메모장에 저장해두세요.
         
-        ![스크린샷 2026-01-25 오후 9.43.02.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.43.02.png)
-        
+        <img width="486" height="253" alt="스크린샷_2026-01-25_오후_9 43 02" src="https://github.com/user-attachments/assets/2b541276-5dc2-4ebc-9d9b-2087152dc21c" />        
 
 3-2. Gemini 노드 배치하기
 
@@ -202,19 +203,20 @@
     - **`Google Gemini Chat Model`** 이라는 노드를 클릭해서 추가합니다.
     - **[HTTP Request]** 노드의 오른쪽 점을 끌어서 **[Google Gemini Chat Model]** 노드의 왼쪽 점에 연결합니다.
         
-        ![스크린샷 2026-01-25 오후 9.46.27.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.46.27.png)
-        
+        <img width="1718" height="651" alt="스크린샷_2026-01-25_오후_9 46 27" src="https://github.com/user-attachments/assets/c8dfd2e4-f3a3-4a6c-89dd-028fd95f8bf1" />
 
+        
 3-3. Gemini 설정하기 (API 키 연결)
 
 방금 만든 **Gemini 노드를 더블 클릭**하세요.
 
-![스크린샷 2026-01-25 오후 9.49.38.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.49.38.png)
+<img width="1860" height="872" alt="스크린샷_2026-01-25_오후_9 49 38" src="https://github.com/user-attachments/assets/dbf67b2d-d3eb-446c-85db-68c9bb577823" />
 
 1. **Credential for Google Gemini API:**
     - `Select Credential`을 누르고 **`Create New`** 를 선택합니다.
         
-        ![스크린샷 2026-01-25 오후 9.50.32.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.50.32.png)
+        <img width="1189" height="728" alt="스크린샷_2026-01-25_오후_9 50 32" src="https://github.com/user-attachments/assets/cab0cb6c-45ca-4f41-93ba-b41c7b7e8bef" />
+
         
     - Host : 그대로 두기
     - **API Key** 칸에 아까 구글 사이트에서 복사한 **키**를 붙여넣으세요.
@@ -225,12 +227,13 @@
 2. **Model:**
     - 목록에서 **`gemini-2.5-flash`** 를 선택하세요.(2026년 1.25.일 기준 최신인거 같음)
     
-    ![스크린샷 2026-01-25 오후 9.53.15.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.53.15.png)
-    
+    <img width="1864" height="873" alt="스크린샷_2026-01-25_오후_9 53 15" src="https://github.com/user-attachments/assets/670e0536-ebce-43c8-bf1b-8d87cdb50c60" />
 
+    
 - 중간에 `When chat message received` 노드 삭제 해주기
     
-    ![스크린샷 2026-01-25 오후 10.12.38.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.12.38.png)
+    <img width="1912" height="642" alt="스크린샷_2026-01-25_오후_10 12 38" src="https://github.com/user-attachments/assets/82c9b664-9ce2-499c-84ff-7adf4cc00807" />
+
     
 - `HTTP Request` 노드의 오른쪽 점 끌어서 `Basic LLM Chain` 노드의 왼쪽 점에 바로 연결하기
     
@@ -238,8 +241,7 @@
     
 - 3번까지 완료 후 상태
     
-    ![스크린샷 2026-01-25 오후 10.17.09.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.17.09.png)
-    
+    <img width="758" height="348" alt="스크린샷_2026-01-25_오후_10 17 09" src="https://github.com/user-attachments/assets/490307dd-ccba-4f55-a962-dca12b27f03c" />
 
 1. 프롬프트 설정
 - 지금 사용하시는 **`Basic LLM Chain`** 방식에서는 명령(Prompt)을 **Chain 노드** 안에 적어야 합니다.
@@ -253,8 +255,8 @@
 - 기본으로 다음과 같이 되어 있는데 설정 바꿔야함
     - Source for Prompt (User Message) 드롭다운 클릭 해서
         - `Connected Chat Trigger Node` → `Define below`
-            
-            ![스크린샷 2026-01-25 오후 10.44.36.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_10.44.36.png)
+
+            <img width="593" height="635" alt="스크린샷_2026-01-25_오후_10 44 36" src="https://github.com/user-attachments/assets/5af79458-baac-4846-a4ec-29b9cc5a16e9" />
             
         - prompt 수정하기 → Connected Chat Trigger Node 지우고 원하는 Prompt 넣기
             - 내가 작성한 AI 프롬프트(영어)
@@ -414,11 +416,11 @@
 
 5-1. + 버튼 누른 후 GitHub 검색하기
 
-![스크린샷 2026-01-25 오후 11.14.33.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.14.33.png)
+<img width="1716" height="651" alt="스크린샷_2026-01-25_오후_11 14 33" src="https://github.com/user-attachments/assets/fb26fa08-b787-45d6-aebc-07c9096f9e4d" />
 
 5-2. `Create a comment on an issue` 검색 후 클릭
 
-![스크린샷 2026-01-25 오후 11.19.20.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.19.20.png)
+<img width="1709" height="642" alt="스크린샷_2026-01-25_오후_11 19 20" src="https://github.com/user-attachments/assets/1eb06c00-60f2-439f-8b76-51a3a45faa76" />
 
 5-3. 설정 입력하기
 
@@ -439,11 +441,11 @@
     - 왼쪽 트리에서 **`Basic LLM Chain`** 찾기 -> **`text`** (방금 AI가 만든 리뷰)를 끌어다 넣기
     - (결과: `{{ $json.text }}`)
 
-![스크린샷 2026-01-25 오후 11.21.59.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.21.59.png)
+<img width="585" height="545" alt="스크린샷_2026-01-25_오후_11 21 59" src="https://github.com/user-attachments/assets/fb28be87-f3a0-479f-b8eb-13d211cb7f23" />
 
 # 최종 노드 배치 사진
 
-![스크린샷 2026-01-25 오후 11.29.01.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.29.01.png)
+<img width="977" height="363" alt="스크린샷_2026-01-25_오후_11 29 01" src="https://github.com/user-attachments/assets/8f9202ab-2ea7-4924-8136-c0e7ace4404f" />
 
 # +Slack 봇 만들기(PR 올리면 자동으로 알려주는 봇)
 
@@ -451,8 +453,7 @@
 
 1. [**Slack API 사이트**](https://api.slack.com/apps) 에 접속해서 로그인합니다.
     
-    ![스크린샷 2026-01-25 오후 11.55.29.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.55.29.png)
-    
+    <img width="1913" height="922" alt="스크린샷_2026-01-25_오후_11 55 29" src="https://github.com/user-attachments/assets/5cba2a5b-4bb9-49aa-a12a-42ecf975d22e" />
 
 1. 중앙 **[Create New App]** 클릭 -> **[From scratch]** 선택
 
@@ -461,39 +462,35 @@
     - **Pick a workspace:** 워크스페이스 선택
     - **[Create App]** 버튼 클릭
         
-        ![스크린샷 2026-01-25 오후 11.57.34.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.57.34.png)
-        
+        <img width="506" height="490" alt="스크린샷_2026-01-25_오후_11 57 34" src="https://github.com/user-attachments/assets/8066f3ad-b6c5-4245-b4ea-4a75619cb4f4" />
     
 2. **권한 주기:**
     - 왼쪽 메뉴에서 **[OAuth & Permissions]** 클릭
-        
-        ![스크린샷 2026-01-25 오후 11.59.02.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.59.02.png)
+
+        <img width="206" height="674" alt="스크린샷_2026-01-25_오후_11 59 02" src="https://github.com/user-attachments/assets/2ad6624b-3abd-4d8d-894e-8929dab0e880" />
         
     - 아래로 쭉~ 내려서 **[Scopes]** -> **[Bot Token Scopes]** 찾기
-        
-        ![스크린샷 2026-01-25 오후 11.59.51.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_11.59.51.png)
+
+        <img width="674" height="631" alt="스크린샷_2026-01-25_오후_11 59 51" src="https://github.com/user-attachments/assets/e485b7c9-acb1-4256-90fd-f499ffcde01a" />
         
     - **[Add an OAuth Scope]** 버튼 누르고 -> **`chat:write`** 검색해서 선택. (이게 있어야 메시지를 씁니다!)
         
-        ![스크린샷 2026-01-26 오전 12.00.32.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.00.32.png)
-        
+        <img width="653" height="340" alt="스크린샷_2026-01-26_오전_12 00 32" src="https://github.com/user-attachments/assets/990aa641-b53f-4d95-aba0-114f9614239b" />
 
 1. **설치하기:**
     - 맨 위로 다시 올라가서 **[Install App]** 클릭 -> **[Install to 부스트캠프 웹모바일 10기 멤버십]**
-        
-        ![스크린샷 2026-01-26 오전 12.03.00.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.03.00.png)
+
+        <img width="213" height="183" alt="스크린샷_2026-01-26_오전_12 03 00" src="https://github.com/user-attachments/assets/844656ec-7121-455e-84b4-995e248c8afa" />
         
     - Review app permissions 허용하기
-        
-        ![스크린샷 2026-01-26 오전 12.04.26.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.04.26.png)
-        
+
+        <img width="819" height="457" alt="스크린샷_2026-01-26_오전_12 04 26" src="https://github.com/user-attachments/assets/48a206f0-590a-4cda-8b4d-10a6461e1a6d" />
 
 1. **토큰 복사:**
     - `xoxb-`로 시작하는 **Bot User OAuth Token**이 보일 겁니다.
     - **[Copy]** 해두기
         
-        ![스크린샷 2026-01-26 오전 12.06.25.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.06.25.png)
-        
+        <img width="652" height="319" alt="스크린샷_2026-01-26_오전_12 06 25" src="https://github.com/user-attachments/assets/ded6b6d7-0126-4ce0-924b-5545a12cd69f" />
 
 # 2. n8n에 Slack 노드 붙이기
 
@@ -501,38 +498,36 @@
 
 1. **노드 추가:** `+` 버튼 누르고 **`Slack`** 검색해서 추가
     
-    ![스크린샷 2026-01-26 오전 12.07.33.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.07.33.png)
-    
+    <img width="1721" height="642" alt="스크린샷_2026-01-26_오전_12 07 33" src="https://github.com/user-attachments/assets/89a0f4bd-bb6d-429f-a0bc-d19a3f6195b7" />
 
 1. `Send a message` 검색해서 연결하기
-    
-    ![스크린샷 2026-01-26 오전 12.09.10.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.09.10.png)
+
+    <img width="1713" height="634" alt="스크린샷_2026-01-26_오전_12 09 10" src="https://github.com/user-attachments/assets/e14a676b-ef46-4b07-b6d2-be2e463dce9b" />
     
 2. **연결:** **[GitHub]** 노드(댓글 단 것) 뒤에 **[Slack]** 노드를 연결합니다.
     
-    ![스크린샷 2026-01-26 오전 12.10.57.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.10.57.png)
+    <img width="1071" height="319" alt="스크린샷_2026-01-26_오전_12 10 57" src="https://github.com/user-attachments/assets/687e5141-0908-4575-bd4c-df32e179014a" />
     
 3. slack 노드 설정하기
     
-    ![스크린샷 2026-01-26 오전 12.09.49.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.09.49.png)
+    <img width="590" height="547" alt="스크린샷_2026-01-26_오전_12 09 49" src="https://github.com/user-attachments/assets/d6a2571d-7b13-4864-bc81-e4fc4335194f" />
     
-
 # 3 Slack 노드 설정
 
 Slack 노드를 더블 클릭해서 설정을 엽니다.
 
 1. **Credential (인증):**
     - `Select Credential` -> **[Create New** Credential**]** 선택
-        
-        ![스크린샷 2026-01-26 오전 12.11.55.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.11.55.png)
+
+        <img width="564" height="103" alt="스크린샷_2026-01-26_오전_12 11 55" src="https://github.com/user-attachments/assets/ee94c66b-1f87-4bc6-bf0d-7b3e572399cc" />
         
     - **Authentication:** `Access Token` 확인
-        
-        ![스크린샷 2026-01-26 오전 12.12.12.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.12.12.png)
+
+        <img width="980" height="490" alt="스크린샷_2026-01-26_오전_12 12 12" src="https://github.com/user-attachments/assets/177fada0-0269-401c-98b5-2120d8ceaa9d" />
         
     - **Access Token:** 아까 복사한 **`xoxb-...`** 토큰 붙여넣고 저장(`Save`)
-        
-        ![스크린샷 2026-01-26 오전 12.15.21.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.15.21.png)
+
+        <img width="1177" height="639" alt="스크린샷_2026-01-26_오전_12 15 21" src="https://github.com/user-attachments/assets/c22b7837-c823-4232-a30a-1145581e1824" />
         
     - **Signature Secret (서명 비밀키):**
         - 이건 슬랙이 n8n에게 말을 걸 때(수신) "나 진짜 슬랙 맞아!"라고 인증하는 암호입니다.
@@ -547,8 +542,8 @@ Slack 노드를 더블 클릭해서 설정을 엽니다.
     - 드롭다운에서 **`By Name`** 을 클릭하세요.
     - 원하는 채널명 입력 : **`그룹프로젝트_web03`**
         - (주의: `#` 기호 없이 이름만 적으세요!)
-    
-    ![스크린샷 2026-01-26 오전 12.21.15.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.21.15.png)
+
+    <img width="567" height="210" alt="스크린샷_2026-01-26_오전_12 21 15" src="https://github.com/user-attachments/assets/d6b74d2d-572d-49a0-9b43-1ed50098154b" />
     
 6. Message Type : `Simple Text Message`
 7. Message Text : `Slack에 보낼 메시지`
@@ -577,17 +572,17 @@ Slack 노드를 더블 클릭해서 설정을 엽니다.
 
 # 진짜 최종
 
-![스크린샷 2026-01-26 오전 12.33.23.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.33.23.png)
+<img width="1093" height="351" alt="스크린샷_2026-01-26_오전_12 33 23" src="https://github.com/user-attachments/assets/b3391940-b4b7-48a0-86af-7bfe7ffcde6d" />
 
 # 24시간 돌리기
 
 - 오른쪽 상단에 Publish 클릭하기
 
-![스크린샷 2026-01-26 오전 12.34.28.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.34.28.png)
+<img width="1908" height="923" alt="스크린샷_2026-01-26_오전_12 34 28" src="https://github.com/user-attachments/assets/5832ce3a-4818-43cf-9d98-ce1434c6c1cf" />
 
 - Publish workflow 설정
-    
-    ![스크린샷 2026-01-26 오전 12.35.40.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.35.40.png)
+
+    <img width="483" height="339" alt="스크린샷_2026-01-26_오전_12 35 40" src="https://github.com/user-attachments/assets/1448ddf1-04f3-46a2-ac06-d5d3638452cc" />
     
 - Got it
     - 메시지의 내용
@@ -596,21 +591,21 @@ Slack 노드를 더블 클릭해서 설정을 엽니다.
             - 아까처럼 화면에서 화살표가 움직이는 게 실시간으로 안 보일 수 있다는 뜻입니다.
             - 나중에 **"Executions (실행 내역)"** 메뉴에 가면 AI가 언제 일했는지 기록을 쭉 볼 수 있습니다.
         
-        ![스크린샷 2026-01-26 오전 12.36.59.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_12.36.59.png)
-        
+        <img width="424" height="211" alt="스크린샷_2026-01-26_오전_12 36 59" src="https://github.com/user-attachments/assets/256670b4-9de4-4d03-bcf7-5e9481b7b308" />
 
 + 추가
 
 -> pull request 뿐만 아니라 commit이나 base branch 바뀌었을때도 code review 동작하길래 if 노드로 분기 처리 해주셔야 합니다
 
-![스크린샷 2026-01-26 오전 11.59.22.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.59.22.png)
+<img width="627" height="360" alt="스크린샷_2026-01-26_오전_11 59 22" src="https://github.com/user-attachments/assets/77f67ca8-3796-4393-8a26-24cab46f7fd3" />
 
 # 진짜 진짜 최종
 
-![스크린샷 2026-01-26 오전 11.59.15.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-26_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_11.59.15.png)
+<img width="985" height="353" alt="스크린샷_2026-01-26_오전_11 59 15" src="https://github.com/user-attachments/assets/82f0730c-26d0-44ba-8d94-a8a073832354" />
 
 # + 보완점
 
 - ai가 간혹 서버가 죽는 경우가 존재해서 retry on fail (실패했을때 재시도 로직을 진행)
 
-![스크린샷 2026-01-28 오전 2.04.45.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-28_%E1%84%8B%E1%85%A9%E1%84%8C%E1%85%A5%E1%86%AB_2.04.45.png)
+<img width="607" height="850" alt="스크린샷_2026-01-28_오전_2 04 45" src="https://github.com/user-attachments/assets/d1a7a432-df77-48b4-877c-cdeba835dd63" />
+
