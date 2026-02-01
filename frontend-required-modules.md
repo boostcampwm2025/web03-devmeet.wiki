@@ -11,6 +11,7 @@ pnpm add mediasoup-client
 
 ```
 
+
 ## 2. socket.io-client
 
 `socket.io-client`는 프론트엔드에서 **시그널링 서버와 WebSocket 통신**을 하기 위해 사용하는 모듈입니다.
@@ -21,6 +22,7 @@ import { io } from "socket.io-client";
 
 - 시그널링 서버는 **Socket.IO 기반 WebSocket**을 사용합니다.
 - HTTP API가 아닌 **이벤트 기반 통신**을 수행합니다.
+
 
 ## 3. mediasoup-client
 
@@ -35,6 +37,7 @@ import * as mediasoupClient from "mediasoup-client";
 - RTP Capability 처리
 
 위 과정들은 **모두 프론트엔드에서 mediasoup-client를 통해 직접 수행**됩니다.
+
 
 ## 4. **⚠️ 주의 사항 (pnpm 사용 시)**
 
@@ -59,6 +62,7 @@ import * as mediasoupClient from "mediasoup-client";
 ```
 
 ※ 실제 설정 예시는 `main_backend/package.json`을 참고합니다.
+
 
 ## 5. 정리
 
