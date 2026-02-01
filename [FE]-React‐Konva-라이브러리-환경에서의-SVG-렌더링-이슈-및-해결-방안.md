@@ -23,10 +23,10 @@
 <ul>
 <li>
 <p>React-Konva의 <code>&lt;Stage&gt;</code>와 <code>&lt;Layer&gt;</code> 내부는 DOM 트리가 아님</p>
-<p>→ 브라우저가 해석해야 하는 HTML 태그(&lt;svg&gt;, &lt;path&gt;, &lt;g&gt;)를 Canvas 내부에 직접 삽입이 불가함</p>
+<p>→ 브라우저가 해석해야 하는 HTML 태그(<code>&lt;svg&gt;</code>, <code>&lt;path&gt;</code>, <code>&lt;g&gt;</code>)를 Canvas 내부에 직접 삽입이 불가함</p>
 </li>
 <li>
-<p>React-Konva는 오직 Konva가 정의한 도형 컴포넌트(&lt;Rect&gt;, &lt;Circle&gt;, &lt;Path&gt;, &lt;Image&gt; 등)만을 이해하고 이를 Canvas 그리기 명령(<code>ctx.moveTo, ctx.fill</code> 등)으로 변환함.</p>
+<p>React-Konva는 오직 Konva가 정의한 도형 컴포넌트(<code>&lt;Rect&gt;</code>, <code>&lt;Circle&gt;</code>, <code>&lt;Path&gt;</code>, <code>&lt;Image&gt;</code> 등)만을 이해하고 이를 Canvas 그리기 명령(<code>ctx.moveTo, ctx.fill</code> 등)으로 변환함.</p>
 </li>
 </ul>
 <h3>결론</h3>
