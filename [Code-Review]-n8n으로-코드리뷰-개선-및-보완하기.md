@@ -136,13 +136,13 @@
 - **Method:** `GET` (기본값)
 - **URL:** 입력창 옆의 작은 데이터 아이콘(표 모양)이나 **변수 아이콘**을 클릭하세요.
     
-    <img width="1418" height="659" alt="스크린샷_2026-01-25_오후_9 27 19" src="https://github.com/user-attachments/assets/ff53ea2c-23b4-4e90-bf93-f4fb0e41adfe" />
+    <img width="800" height="400" alt="스크린샷_2026-01-25_오후_9 27 19" src="https://github.com/user-attachments/assets/ff53ea2c-23b4-4e90-bf93-f4fb0e41adfe" />
 
     
     - 왼쪽 트리(Input Data)에서 `pull_request` -> `diff_url`을 찾아서 마우스로 끌어다 URL 칸에 넣으세요.
     - 결과적으로 `{{ $json.pull_request.diff_url }}` 같은 모양이 됩니다.
     
-    <img width="1868" height="873" alt="스크린샷_2026-01-25_오후_9 27 54" src="https://github.com/user-attachments/assets/148d5648-8d66-45e5-b4d8-69c420c94577" />
+    <img width="800" height="400" alt="스크린샷_2026-01-25_오후_9 27 54" src="https://github.com/user-attachments/assets/148d5648-8d66-45e5-b4d8-69c420c94577" />
 
 2-3. 인증 설정 (중요: 비공개 레포지토리 접근)
 
@@ -161,7 +161,7 @@
             - (주의: `token` 한 칸 띄우고 아까 복사해둔 `ghp_` 토큰 전체를 붙여넣으세요.)
         - **Allowed HTTP Request Domains : All(그대로 두기)**
     
-     <img width="1183" height="725" alt="스크린샷_2026-01-25_오후_9 33 34" src="https://github.com/user-attachments/assets/987945f9-ce58-4a5c-bae7-fba7c8a8e6eb" />
+     <img width="800" height="500" alt="스크린샷_2026-01-25_오후_9 33 34" src="https://github.com/user-attachments/assets/987945f9-ce58-4a5c-bae7-fba7c8a8e6eb" />
 
        
 - 최종 설정
@@ -174,7 +174,7 @@
 - 설정을 마쳤으면 **`Execute step`** 버튼을 눌러보세요.
 - **성공하면?** OUTPUT 창에 `diff --git a/README.md ...` 처럼 **`+`,  기호가 섞인 복잡한 코드 덩어리**가 텍스트로 보일 겁니다.
 
-<img width="1866" height="868" alt="스크린샷_2026-01-25_오후_9 23 05" src="https://github.com/user-attachments/assets/3285cc52-9178-4a5c-8b8f-5d062736f8c6" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_9 23 05" src="https://github.com/user-attachments/assets/3285cc52-9178-4a5c-8b8f-5d062736f8c6" />
 
 > **3. OpenAI Chat Model 노드 (AI 뇌)**
 > 
@@ -203,19 +203,19 @@
     - **`Google Gemini Chat Model`** 이라는 노드를 클릭해서 추가합니다.
     - **[HTTP Request]** 노드의 오른쪽 점을 끌어서 **[Google Gemini Chat Model]** 노드의 왼쪽 점에 연결합니다.
         
-        <img width="1718" height="651" alt="스크린샷_2026-01-25_오후_9 46 27" src="https://github.com/user-attachments/assets/c8dfd2e4-f3a3-4a6c-89dd-028fd95f8bf1" />
+        <img width="800" height="400" alt="스크린샷_2026-01-25_오후_9 46 27" src="https://github.com/user-attachments/assets/c8dfd2e4-f3a3-4a6c-89dd-028fd95f8bf1" />
 
         
 3-3. Gemini 설정하기 (API 키 연결)
 
 방금 만든 **Gemini 노드를 더블 클릭**하세요.
 
-<img width="1860" height="872" alt="스크린샷_2026-01-25_오후_9 49 38" src="https://github.com/user-attachments/assets/dbf67b2d-d3eb-446c-85db-68c9bb577823" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_9 49 38" src="https://github.com/user-attachments/assets/dbf67b2d-d3eb-446c-85db-68c9bb577823" />
 
 1. **Credential for Google Gemini API:**
     - `Select Credential`을 누르고 **`Create New`** 를 선택합니다.
         
-        <img width="1189" height="728" alt="스크린샷_2026-01-25_오후_9 50 32" src="https://github.com/user-attachments/assets/cab0cb6c-45ca-4f41-93ba-b41c7b7e8bef" />
+        <img width="800" height="600" alt="스크린샷_2026-01-25_오후_9 50 32" src="https://github.com/user-attachments/assets/cab0cb6c-45ca-4f41-93ba-b41c7b7e8bef" />
 
         
     - Host : 그대로 두기
@@ -227,12 +227,12 @@
 2. **Model:**
     - 목록에서 **`gemini-2.5-flash`** 를 선택하세요.(2026년 1.25.일 기준 최신인거 같음)
     
-    <img width="1864" height="873" alt="스크린샷_2026-01-25_오후_9 53 15" src="https://github.com/user-attachments/assets/670e0536-ebce-43c8-bf1b-8d87cdb50c60" />
+    <img width="800" height="400" alt="스크린샷_2026-01-25_오후_9 53 15" src="https://github.com/user-attachments/assets/670e0536-ebce-43c8-bf1b-8d87cdb50c60" />
 
     
 - 중간에 `When chat message received` 노드 삭제 해주기
     
-    <img width="1912" height="642" alt="스크린샷_2026-01-25_오후_10 12 38" src="https://github.com/user-attachments/assets/82c9b664-9ce2-499c-84ff-7adf4cc00807" />
+    <img width="800" height="300" alt="스크린샷_2026-01-25_오후_10 12 38" src="https://github.com/user-attachments/assets/82c9b664-9ce2-499c-84ff-7adf4cc00807" />
 
     
 - `HTTP Request` 노드의 오른쪽 점 끌어서 `Basic LLM Chain` 노드의 왼쪽 점에 바로 연결하기
@@ -416,11 +416,11 @@
 
 5-1. + 버튼 누른 후 GitHub 검색하기
 
-<img width="1716" height="651" alt="스크린샷_2026-01-25_오후_11 14 33" src="https://github.com/user-attachments/assets/fb26fa08-b787-45d6-aebc-07c9096f9e4d" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_11 14 33" src="https://github.com/user-attachments/assets/fb26fa08-b787-45d6-aebc-07c9096f9e4d" />
 
 5-2. `Create a comment on an issue` 검색 후 클릭
 
-<img width="1709" height="642" alt="스크린샷_2026-01-25_오후_11 19 20" src="https://github.com/user-attachments/assets/1eb06c00-60f2-439f-8b76-51a3a45faa76" />
+<img width="800" height="400" alt="스크린샷_2026-01-25_오후_11 19 20" src="https://github.com/user-attachments/assets/1eb06c00-60f2-439f-8b76-51a3a45faa76" />
 
 5-3. 설정 입력하기
 
@@ -445,7 +445,7 @@
 
 # 최종 노드 배치 사진
 
-<img width="977" height="363" alt="스크린샷_2026-01-25_오후_11 29 01" src="https://github.com/user-attachments/assets/8f9202ab-2ea7-4924-8136-c0e7ace4404f" />
+<img width="800" height="233" alt="스크린샷_2026-01-25_오후_11 29 01" src="https://github.com/user-attachments/assets/8f9202ab-2ea7-4924-8136-c0e7ace4404f" />
 
 # +Slack 봇 만들기(PR 올리면 자동으로 알려주는 봇)
 
@@ -453,7 +453,7 @@
 
 1. [**Slack API 사이트**](https://api.slack.com/apps) 에 접속해서 로그인합니다.
     
-    <img width="1913" height="922" alt="스크린샷_2026-01-25_오후_11 55 29" src="https://github.com/user-attachments/assets/5cba2a5b-4bb9-49aa-a12a-42ecf975d22e" />
+    <img width="800" height="400" alt="스크린샷_2026-01-25_오후_11 55 29" src="https://github.com/user-attachments/assets/5cba2a5b-4bb9-49aa-a12a-42ecf975d22e" />
 
 1. 중앙 **[Create New App]** 클릭 -> **[From scratch]** 선택
 
@@ -498,15 +498,15 @@
 
 1. **노드 추가:** `+` 버튼 누르고 **`Slack`** 검색해서 추가
     
-    <img width="1721" height="642" alt="스크린샷_2026-01-26_오전_12 07 33" src="https://github.com/user-attachments/assets/89a0f4bd-bb6d-429f-a0bc-d19a3f6195b7" />
+    <img width="800" height="333" alt="스크린샷_2026-01-26_오전_12 07 33" src="https://github.com/user-attachments/assets/89a0f4bd-bb6d-429f-a0bc-d19a3f6195b7" />
 
 1. `Send a message` 검색해서 연결하기
 
-    <img width="1713" height="634" alt="스크린샷_2026-01-26_오전_12 09 10" src="https://github.com/user-attachments/assets/e14a676b-ef46-4b07-b6d2-be2e463dce9b" />
+    <img width="800" height="233" alt="스크린샷_2026-01-26_오전_12 09 10" src="https://github.com/user-attachments/assets/e14a676b-ef46-4b07-b6d2-be2e463dce9b" />
     
 2. **연결:** **[GitHub]** 노드(댓글 단 것) 뒤에 **[Slack]** 노드를 연결합니다.
     
-    <img width="1071" height="319" alt="스크린샷_2026-01-26_오전_12 10 57" src="https://github.com/user-attachments/assets/687e5141-0908-4575-bd4c-df32e179014a" />
+    <img width="800" height="233" alt="스크린샷_2026-01-26_오전_12 10 57" src="https://github.com/user-attachments/assets/687e5141-0908-4575-bd4c-df32e179014a" />
     
 3. slack 노드 설정하기
     
@@ -527,7 +527,7 @@ Slack 노드를 더블 클릭해서 설정을 엽니다.
         
     - **Access Token:** 아까 복사한 **`xoxb-...`** 토큰 붙여넣고 저장(`Save`)
 
-        <img width="1177" height="639" alt="스크린샷_2026-01-26_오전_12 15 21" src="https://github.com/user-attachments/assets/c22b7837-c823-4232-a30a-1145581e1824" />
+        <img width="800" height="400" alt="스크린샷_2026-01-26_오전_12 15 21" src="https://github.com/user-attachments/assets/c22b7837-c823-4232-a30a-1145581e1824" />
         
     - **Signature Secret (서명 비밀키):**
         - 이건 슬랙이 n8n에게 말을 걸 때(수신) "나 진짜 슬랙 맞아!"라고 인증하는 암호입니다.
@@ -572,13 +572,13 @@ Slack 노드를 더블 클릭해서 설정을 엽니다.
 
 # 진짜 최종
 
-<img width="1093" height="351" alt="스크린샷_2026-01-26_오전_12 33 23" src="https://github.com/user-attachments/assets/b3391940-b4b7-48a0-86af-7bfe7ffcde6d" />
+<img width="800" height="233" alt="스크린샷_2026-01-26_오전_12 33 23" src="https://github.com/user-attachments/assets/b3391940-b4b7-48a0-86af-7bfe7ffcde6d" />
 
 # 24시간 돌리기
 
 - 오른쪽 상단에 Publish 클릭하기
 
-<img width="1908" height="923" alt="스크린샷_2026-01-26_오전_12 34 28" src="https://github.com/user-attachments/assets/5832ce3a-4818-43cf-9d98-ce1434c6c1cf" />
+<img width="800" height="400" alt="스크린샷_2026-01-26_오전_12 34 28" src="https://github.com/user-attachments/assets/5832ce3a-4818-43cf-9d98-ce1434c6c1cf" />
 
 - Publish workflow 설정
 
