@@ -54,5 +54,8 @@
 </a></li>
 <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%EC%BD%94%EB%93%9C%EC%97%90%EB%94%94%ED%84%B0-%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0-%EB%B0%8F-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%A1%9C%EC%A7%81-%EC%97%B0%EB%8F%99-(w.-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)">(deprecated) [FE] 코드에디터 소켓 연결 및 실시간 로직 연동</a></li>
 
+<li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BBE%5D-%ED%9A%8C%EC%9D%98-%EB%8B%A8%EC%9C%84-%ED%98%91%EC%97%85-%ED%88%B4-%EC%83%81%ED%83%9C-%EA%B3%B5%EC%9C%A0-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95">(deprecated) [BE] 회의 단위 협업 툴 상태 공유 문제 해결 과정 </a></li>
+
+<li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BBE%5D-Yjs-%EA%B8%B0%EB%B0%98-%EB%AC%B8%EC%84%9C-%EB%8F%99%EA%B8%B0%ED%99%94-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95">(deprecated) [BE] Yjs 기반 문서 동기화 문제 해결 과정 </a></li>
 </ul>
 
