@@ -1,6 +1,6 @@
 <h2>기본 흐름</h2>
 <h3>1. URL 및 <code>state</code> 생성</h3>
-<p>프론트엔드가 로그인 버튼을 눌러 로그인 URL을 요청하면, 백엔드는 <strong>무작위 문자열</strong>인 <code>state</code>를 생성하여 **세션(또는 Redis/DB)**에 저장하고, 이를 포함한 <strong>카카오 로그인 URL</strong>을 반환합니다.</p>
+<p>프론트엔드가 로그인 버튼을 눌러 로그인 URL을 요청하면, 백엔드는 <strong>무작위 문자열</strong>인 <code>state</code>를 생성하여 세션(또는 Redis/DB)에 저장하고, 이를 포함한 <strong>카카오 로그인 URL</strong>을 반환합니다.</p>
 <h3>2. 로그인 진행</h3>
 <p>사용자가 카카오 로그인 페이지에서 인증 및 정보 동의를 진행합니다.</p>
 <h3>3. 코드 및 <code>state</code> 전달</h3>
