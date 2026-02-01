@@ -27,7 +27,7 @@
 <h2> 개발 DOCS </h2>
 
   <ul>
-    <li><a href="#"> 🧱 아키텍처</a></li>
+    <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%EC%BD%94%EB%93%9C%EC%97%90%EB%94%94%ED%84%B0-%EC%8B%A4%EC%8B%9C%EA%B0%84-Yjs-%EB%8F%99%EA%B8%B0%ED%99%94-Flow">🧱 코드에디터 실시간 Yjs 동기화 아키텍처</a></li>
     <li><a href="#"> 📁 프로젝트 구조</a></li>
   </ul>
 
