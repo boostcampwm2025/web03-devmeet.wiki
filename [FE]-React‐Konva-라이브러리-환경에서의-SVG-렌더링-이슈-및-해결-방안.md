@@ -117,7 +117,7 @@
 </ul>
 </li>
 </ul>
-<h1>비교 및 권장 사항</h1>
+<h1>비교</h1>
 
 비교 항목 | Path (Vector) | use-image (Bitmap) | HTML Overlay
 -- | -- | -- | --
