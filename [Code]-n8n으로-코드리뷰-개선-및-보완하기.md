@@ -1,10 +1,8 @@
-# [코드리뷰 자동화] pull request 생성 시
+>[!NOTE]
+>
+> - 
+> - Pull Request를 생성하였을때 body의 action이 opened 일때 해당 트리거가 발생합니다.
 
-<aside>
-💡
-
-- Pull Request를 생성하였을때 body의 action이 opened 일때 해당 트리거가 발생합니다.
-</aside>
 
 # 동작 흐름
 
