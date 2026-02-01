@@ -42,6 +42,14 @@
 <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%B1%84%ED%8C%85-%EB%B0%8F-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8C%8C%EC%9D%BC-%EC%A0%84%EC%86%A1-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%ED%98%84-%EA%B8%B0%EB%A1%9D">웹소켓 채팅 및 대용량 파일 전송 시스템 구현 기록</a></li>
   </ul>
 
+<h2> 개인 기술 경험 모음 </h2>
+<ul>
+    <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BFE%5D-%ED%86%B5%ED%99%94-%EC%9D%8C%EC%A7%88-%EA%B0%9C%EC%84%A0">[FE] 통화 음질 개선</a></li>
+   
+
+</ul>
+
+
 
 <h2> 기록 </h2>
 
