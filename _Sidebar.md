@@ -39,7 +39,7 @@
 <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%EC%9B%B9%EC%86%8C%EC%BC%93-%EC%B1%84%ED%8C%85-%EB%B0%8F-%EB%8C%80%EC%9A%A9%EB%9F%89-%ED%8C%8C%EC%9D%BC-%EC%A0%84%EC%86%A1-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%ED%98%84-%EA%B8%B0%EB%A1%9D">웹소켓 채팅 및 대용량 파일 전송 시스템 구현 기록</a></li>
   </ul>
 
-<h2> 개인  </h2>
+<h2> 개인 트러블슈팅 모음 </h2>
 <ul>
     <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BFE%5D-%ED%86%B5%ED%99%94-%EC%9D%8C%EC%A7%88-%EA%B0%9C%EC%84%A0">[FE] 통화 음질 개선</a></li>
     <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BFE%5D-React%E2%80%90Konva-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C%EC%9D%98-SVG-%EB%A0%8C%EB%8D%94%EB%A7%81-%EC%9D%B4%EC%8A%88-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EB%B0%A9%EC%95%88">[FE] React-Konva 라이브러리 환경에서의 SVG 렌더링 이슈 및 해결 방안</a></li>
