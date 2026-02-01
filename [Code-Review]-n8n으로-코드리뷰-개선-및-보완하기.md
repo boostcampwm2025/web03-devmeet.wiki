@@ -9,10 +9,12 @@
 
 # 동작 흐름
 
-1. **GitHub에 PR(Pull Request)을 올린다.**
-2. **n8n이 코드를 읽는다.**
-3. **AI가 분석한다**
-4. **자동으로 댓글을 달아준다**
+<img width="826" height="214" alt="스크린샷 2026-02-02 오전 1 12 00" src="https://github.com/user-attachments/assets/d9d9c1a6-532f-48e8-adfb-5436e572ad6a" />
+
+1. GitHub에 PR(Pull Request)을 올린다.
+2. n8n이 코드를 읽는다.
+3. AI가 분석한다.
+4. 자동으로 댓글을 달아준다.
 5. Slack으로 메시지가 간다.
 
 # n8n 셋팅 흐름
@@ -25,20 +27,20 @@
 # 준비물
 
 - **GitHub Personal Access Token (PAT):** n8n이 내 깃허브를 읽고 쓸 수 있는 열쇠
-- **OpenAI API Key:** AI에게 일을 시킬 때 필요한 열쇠 → 유료 계정 필요
+- **OpenAI API Key:** AI에게 일을 시킬 때 필요한 열쇠
 
 # 1. GitHub 토큰 만들기
 
 - GitHub 접속 -> 우측 상단 프로필 -> **Settings**
 - 왼쪽 메뉴 맨 아래 **Developer settings** -> **Personal access tokens** -> **Tokens (classic)**
 - **Generate new token (classic)** 클릭
-- 권한 체크: `repo` (필수), `admin:repo_hook` (필수)
-- 생성된 토큰(`ghp_...`)을 복사해둡니다. (한 번만 보여주니 메모장에 저장!)
+- 권한 체크: `repo`, `admin:repo_hook` 체크
+- 생성된 토큰(`ghp_...`)을 복사해둡니다.
 
 내가 한 기본 설정
 
 - Note : n8n-code-review
-- 체크된 항목 repo / admin:repo_hook
+- 체크된 항목 : repo / admin:repo_hook
 
 → Generate new token 후 ghp… 키 복사
 
@@ -51,13 +53,8 @@
 
 - 기입 예시
     
-    ![스크린샷 2026-01-25 오후 2.44.11.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_2.44.11.png)
+    <img width="1171" height="684" alt="스크린샷_2026-01-25_오후_2 45 05" src="https://github.com/user-attachments/assets/1c8615ee-3a32-4ccd-89c7-de1a01079944" />
     
-- 기입 완료 후 화면
-    
-    ![스크린샷 2026-01-25 오후 2.45.05.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_2.45.05.png)
-    
-
 ### 3단계: 워크플로우 만들기 (노드 배치)
 
 이제 n8n 에디터에서 아래 노드들을 순서대로 연결하면 됩니다.
@@ -65,28 +62,28 @@
 > **1. GitHub Trigger 노드 (시작점)**
 > 
 > - **Authentication:** 방금 만든 GitHub Credential 선택
-> - **Repository:** 리뷰할 내 저장소 이름 (예: `kumadev/bangbang`)
+> - **Repository:** 리뷰할 내 저장소 이름 (예: `kumadev/devmeet`)
 > - **Events:** `Pull Request` 선택 (Opened, Synchronize 체크)
 
 3-1. 하단 화면에서 `Start from scratch`클릭
 
-![스크린샷 2026-01-25 오후 2.46.23.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_2.46.23.png)
+<img width="1917" height="927" alt="스크린샷_2026-01-25_오후_2 46 23" src="https://github.com/user-attachments/assets/9274c0e2-d459-4b86-ac37-6ad15a3f364b" />
 
 3-2. 다음 화면에서 중앙에 `Add first step…` 클릭
 
-![스크린샷 2026-01-25 오후 2.47.16.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_2.47.16.png)
+<img width="1916" height="926" alt="스크린샷_2026-01-25_오후_2 47 16" src="https://github.com/user-attachments/assets/a1c6e59d-e99b-4291-b783-2b33b8d6f094" />
 
 3-3. 검색창에서 Github 검색 후 `Github` 클릭
 
-![스크린샷 2026-01-25 오후 2.52.25.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_2.52.25.png)
+<img width="1919" height="924" alt="스크린샷_2026-01-25_오후_2 52 25" src="https://github.com/user-attachments/assets/74a46512-1736-4d06-bcb0-a8c1e37af68d" />
 
 3-4. `on pull request` 검색
 
-![스크린샷 2026-01-25 오후 2.53.40.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_2.53.40.png)
+<img width="1916" height="923" alt="스크린샷_2026-01-25_오후_2 53 40" src="https://github.com/user-attachments/assets/8a8336fd-e0ae-4932-9802-147fd91ed6fd" />
 
 3-5. 설정창에서 레포 설정 기입
 
-![스크린샷 2026-01-25 오후 2.54.26.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_2.54.26.png)
+<img width="1200" height="720" alt="스크린샷_2026-01-25_오후_2 54 26" src="https://github.com/user-attachments/assets/250d8d9a-d7cc-4325-b862-950a6ca07b75" />
 
 - 레포 설정 예시)
     - Credential to connect with → 아까 2번에서 만들었던 내용 클릭
@@ -100,7 +97,8 @@
         - `Pull Request`로 설정
     - 전부 기입 후 예시
         
-        ![스크린샷 2026-01-25 오후 2.56.41.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_2.56.41.png)
+        <img width="1915" height="923" alt="스크린샷_2026-01-25_오후_2 56 41" src="https://github.com/user-attachments/assets/06ec9b10-1e7a-45ee-b3cd-a1a91870979b" />
+
         
     - 주의 사항
         - 만약 **Repository Owner** 목록을 눌렀는데 **`boostcampwm2025`가 안 보인다면**, 아까 토큰 설정에서 **SSO 승인**이 덜 되었거나 n8n이 목록을 못 불러오는 경우
@@ -118,7 +116,7 @@
 
 3-6. `Execute step` 버튼 클릭하기 → 클릭 이후에 **`Listening for events...`** (신호 기다리는 중) 상태로 바뀜
 
-![스크린샷 2026-01-25 오후 3.02.54.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_3.02.54.png)
+<img width="1915" height="919" alt="스크린샷_2026-01-25_오후_3 02 54" src="https://github.com/user-attachments/assets/66ab0b60-5398-4c80-a68b-fc27b0ba8671" />
 
 > **2. HTTP Request 노드 (변경된 코드 가져오기)**
 > 
@@ -127,7 +125,9 @@
 
 2-1. n8n 캔버스(바탕화면)에서 **`+` 버튼**을 누르고 **`HTTP Request`** 노드를 추가해서 연결해 주세요.
 
-![스크린샷 2026-01-25 오후 9.22.15.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.22.15.png)
+<img width="1200" height="641" alt="스크린샷_2026-01-25_오후_9 22 15" src="https://github.com/user-attachments/assets/f5a6f972-ff61-4555-9b2b-23ce7059f7cc" />
+
+
 
 ![스크린샷 2026-01-25 오후 9.24.01.png](%5B%EC%BD%94%EB%93%9C%EB%A6%AC%EB%B7%B0%20%EC%9E%90%EB%8F%99%ED%99%94%5D%20pull%20request%20%EC%83%9D%EC%84%B1%20%EC%8B%9C/%E1%84%89%E1%85%B3%E1%84%8F%E1%85%B3%E1%84%85%E1%85%B5%E1%86%AB%E1%84%89%E1%85%A3%E1%86%BA_2026-01-25_%E1%84%8B%E1%85%A9%E1%84%92%E1%85%AE_9.24.01.png)
 
