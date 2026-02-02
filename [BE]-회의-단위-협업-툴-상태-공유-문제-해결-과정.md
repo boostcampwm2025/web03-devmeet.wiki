@@ -37,8 +37,7 @@ Yjs는 문서 변경 내용을 **바이트 형태의 update**로 관리하며, �
 
 업데이트를 적용할 수 있도록 구성하였습니다.
 
-<img width="10126" height="8213" alt="image" src="https://github.com/user-attachments/assets/55ea6487-0024-44b1-9435-dc13a7f6218e" />
-
+<img width="10126" height="8213" alt="image" src="https://github.com/user-attachments/assets/21129f97-d2b2-49c0-b9ba-afa8d6af9b3a" />
 
 ## 1. redis 자료 구조
 
