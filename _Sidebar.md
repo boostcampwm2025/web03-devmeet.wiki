@@ -52,7 +52,7 @@
 
 <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BFE%5D-next-image%EC%9D%98-%EB%B9%84%EB%8F%99%EA%B8%B0-%EB%A1%9C%EB%94%A9%EC%97%90-%EB%94%B0%EB%A5%B8-Layout-Shift%EC%99%80-%EC%B1%84%ED%8C%85-%EC%8A%A4%ED%81%AC%EB%A1%A4-%EB%8F%99%EA%B8%B0%ED%99%94-%EA%B0%9C%EC%84%A0">[FE] next image의 비동기 로딩에 따른 Layout Shift와 채팅 스크롤 동기화 개선
 </a></li>
-<li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%EC%BD%94%EB%93%9C%EC%97%90%EB%94%94%ED%84%B0-%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0-%EB%B0%8F-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%A1%9C%EC%A7%81-%EC%97%B0%EB%8F%99-(w.-%ED%8A%B8%EB%9F%AC%EB%B8%94%EC%8A%88%ED%8C%85)"> [FE] 코드에디터 소켓 연결 및 실시간 로직 연동</a></li>
+<li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/(deprecated)-%EC%BD%94%EB%93%9C%EC%97%90%EB%94%94%ED%84%B0-%EC%86%8C%EC%BC%93-%EC%97%B0%EA%B2%B0-%EB%B0%8F-%EC%8B%A4%EC%8B%9C%EA%B0%84-%EB%A1%9C%EC%A7%81-%EC%97%B0%EB%8F%99">(deprecated) [FE] 코드에디터 소켓 연결 및 실시간 로직 연동</a></li>
 
 <li><a href="https://github.com/boostcampwm2025/web03-devmeet/wiki/%5BBE%5D-%ED%9A%8C%EC%9D%98-%EB%8B%A8%EC%9C%84-%ED%98%91%EC%97%85-%ED%88%B4-%EC%83%81%ED%83%9C-%EA%B3%B5%EC%9C%A0-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95"> [BE] 회의 단위 협업 툴 상태 공유 문제 해결 과정 </a></li>
 
